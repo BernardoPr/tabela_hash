@@ -15,7 +15,7 @@ import estruturas.ListaDinamica;
  * - Distribuição das chaves na tabela
  */
 public class App {
-    private static final String NAMES_FILE = "bin/female_names.txt";
+    private static final String NAMES_FILE = "female_names.txt";
     private static final int EXPECTED_NAMES = 5000;
     
     public static void main(String[] args) {
